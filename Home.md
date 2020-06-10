@@ -10,3 +10,7 @@ Feature-list:
 * Pulle kamper automatisk fra e.g. Premier League
 * Pulle resultater etter kamper er ferdig og stenge betting
 * Integere med Teams (poster der i egen kanal når en kamp er ferdig etc.)
+
+Forslag til auth: Facebook eller google integrasjon med OAuth. Dette er veldig enkelt, det finnes ferdige react libraries som tar seg av det.
+
+Forslag: Bruk react-router til å vise forskjellige sider.

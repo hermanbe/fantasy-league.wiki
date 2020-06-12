@@ -14,3 +14,5 @@ Feature-list:
 Forslag til auth: Facebook eller google integrasjon med OAuth. Dette er veldig enkelt, det finnes ferdige react libraries som tar seg av det.
 
 Forslag: Bruk react-router til å vise forskjellige sider.
+
+Forslag: Bruk puppeteer til GUI/E2E testing
